@@ -1,0 +1,5 @@
+{
+  "name": "Carnet de Suivi",
+  "description": "Gestion des paiements de cours de renforcement par année scolaire.",
+  "requestFramePermissions": []
+}

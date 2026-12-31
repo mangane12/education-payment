@@ -1,0 +1,623 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suivi des paiements — Carnet de Suivi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f76ecdb1b64f739c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B0BEFE',
+        'light-on-secondary-container': '#3D4C83',
+        'light-tertiary': '#8E0026',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BA0035',
+        'light-on-tertiary-container': '#FFC7C9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#A4B2F1',
+        'dark-tertiary': '#FFB3B6',
+        'dark-on-tertiary': '#68001A',
+        'dark-tertiary-container': '#BA0035',
+        'dark-on-tertiary-container': '#FFC7C9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col pb-[84px]">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs">
+          <a href="../accueil-cours/AccueilCours.html" aria-label="Retour à l&#39;accueil des cours" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]">home</span>
+          </a>
+          <!-- COMPONENT: button-icon -->
+          <button id="prev-month-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mois précédent" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+          </button>
+          <div class="px-gutter-xs">
+            <h1 id="current-month-label" class="font-headline text-headline-md text-light-on-surface text-balance">Décembre 2026</h1>
+            <p class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Tarif : 10 000 FCFA / mois</p>
+          </div>
+          <!-- COMPONENT: button-icon -->
+          <button id="next-month-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mois suivant" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]">chevron_right</span>
+          </button>
+        </div>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="open-add-student-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Ajouter un élève" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]">person_add</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Monthly Summary Card -->
+      <!-- COMPONENT: card-outlined -->
+      <section aria-label="Bilan mensuel" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bilan du mois</h2>
+          <span id="summary-student-count" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">12 élèves</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <p id="summary-collected" data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-light-on-surface tabular-nums">80 000 FCFA</p>
+            <span id="summary-percent" class="font-mono text-mono-sm text-light-primary tabular-nums">67 %</span>
+          </div>
+          <p id="summary-expected" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">Encaissés sur 120 000 FCFA attendus</p>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+          <div id="summary-progress-bar" class="h-full bg-light-primary rounded-full" style="width: 67%;"></div>
+        </div>
+
+        <!-- Quick status counters -->
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-success" aria-hidden="true">check_circle</span>
+            <span id="summary-paid-count" class="font-label text-label-md text-light-on-surface tabular-nums">8 à jour</span>
+          </div>
+          <div class="flex items-center justify-end gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-light-error" aria-hidden="true">error</span>
+            <span id="summary-arrears-count" class="font-label text-label-md text-light-error tabular-nums">2 en arriéré</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filters: Status + Class -->
+      <section aria-label="Filtres" class="flex flex-col gap-gutter-sm">
+        <!-- Status Filter Row -->
+        <div id="status-filters" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-0.5">
+          <button type="button" data-status-filter="all" aria-pressed="true" class="status-filter-btn shrink-0 inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Tous (12)</span>
+          </button>
+          <button type="button" data-status-filter="arrears" aria-pressed="false" class="status-filter-btn shrink-0 inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">warning</span>
+            <span data-design-text-token="label-md">Arriérés (2)</span>
+          </button>
+          <button type="button" data-status-filter="pending" aria-pressed="false" class="status-filter-btn shrink-0 inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">En attente (2)</span>
+          </button>
+          <button type="button" data-status-filter="paid" aria-pressed="false" class="status-filter-btn shrink-0 inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">À jour (8)</span>
+          </button>
+        </div>
+
+        <!-- Class Filter Chips -->
+        <div id="class-filters" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar">
+          <!-- COMPONENT: chip-filter-selected -->
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-class-filter="all" type="button" aria-pressed="true" class="class-filter-btn shrink-0 inline-flex items-center justify-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Toutes les classes</span>
+          </button>
+          <!-- COMPONENT: chip-filter -->
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-class-filter="3ème" type="button" aria-pressed="false" class="class-filter-btn shrink-0 inline-flex items-center justify-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">3ème (4)</span>
+          </button>
+          <!-- COMPONENT: chip-filter -->
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-class-filter="1ère" type="button" aria-pressed="false" class="class-filter-btn shrink-0 inline-flex items-center justify-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">1ère (4)</span>
+          </button>
+          <!-- COMPONENT: chip-filter -->
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-class-filter="Terminale" type="button" aria-pressed="false" class="class-filter-btn shrink-0 inline-flex items-center justify-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Terminale (4)</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Student Payment List -->
+      <section aria-label="Liste des élèves" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface">Élèves</h2>
+          <span id="visible-count-label" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">12 affichés</span>
+        </div>
+
+        <div id="student-list" class="flex flex-col gap-gutter-sm">
+          <!-- Rendered by JS, with initial static fallback matching exact structure -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="Navigation principale" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <div class="grid grid-cols-3 gap-gutter-xs">
+        <a href="#suivi" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">fact_check</span>
+          <span class="font-label text-label-sm">Suivi</span>
+        </a>
+        <a href="../liste-eleves/ListeEleves.html" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">groups</span>
+          <span class="font-label text-label-sm">Élèves</span>
+        </a>
+        <a href="../historique-paiements/HistoriquePaiements.html" class="flex flex-col items-center justify-center gap-0.5 py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">history</span>
+          <span class="font-label text-label-sm">Historique</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <!-- Quick Pay Bottom Sheet -->
+  <div id="pay-modal" hidden class="fixed inset-0 z-30 flex items-end justify-center bg-light-on-surface/40">
+    <div class="w-full max-w-[390px] bg-light-surface-container-lowest rounded-t-lg border-t border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <header class="flex items-start justify-between gap-gutter-md">
+        <div>
+          <h3 id="pay-modal-name" class="font-headline text-headline-md text-light-on-surface">Aminata Diallo</h3>
+          <p id="pay-modal-class" class="font-body text-body-md text-light-on-surface-variant">Terminale · 10 000 FCFA / mois</p>
+        </div>
+        <button id="close-pay-modal" type="button" aria-label="Fermer" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded bg-light-surface-container-low text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </header>
+
+      <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-md text-light-on-surface-variant">Mois concernés</span>
+          <span id="pay-modal-months" class="font-label text-label-md text-light-on-surface">Oct., Nov., Déc. 2026</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-md text-light-on-surface-variant">Date d&#39;encaissement</span>
+          <span id="pay-modal-date" class="font-mono text-mono-sm text-light-on-surface tabular-nums">24/12/2026</span>
+        </div>
+        <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant mt-gutter-xs">
+          <span class="font-title text-title-md text-light-on-surface">Montant à encaisser</span>
+          <span id="pay-modal-amount" class="font-mono text-mono-md text-light-primary tabular-nums">30 000 FCFA</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <!-- COMPONENT: button-secondary -->
+        <button id="cancel-pay-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-lg">
+          <span data-design-text-token="label-lg">Annuler</span>
+        </button>
+        <!-- COMPONENT: button-primary -->
+        <button id="confirm-pay-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">Confirmer</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Student Bottom Sheet -->
+  <div id="add-modal" hidden class="fixed inset-0 z-30 flex items-end justify-center bg-light-on-surface/40">
+    <form id="add-student-form" class="w-full max-w-[390px] bg-light-surface-container-lowest rounded-t-lg border-t border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+      <header class="flex items-center justify-between">
+        <h3 class="font-headline text-headline-md text-light-on-surface">Nouvel élève</h3>
+        <button id="close-add-modal" type="button" aria-label="Fermer" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded bg-light-surface-container-low text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </header>
+      <div class="flex flex-col gap-gutter-xs">
+        <label for="new-student-name" class="font-label text-label-md text-light-on-surface">Nom complet</label>
+        <input id="new-student-name" type="text" required placeholder="Ex : Salif Coulibaly" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <label for="new-student-class" class="font-label text-label-md text-light-on-surface">Classe</label>
+        <select id="new-student-class" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+          <option value="3ème">3ème</option>
+          <option value="1ère">1ère</option>
+          <option value="Terminale">Terminale</option>
+        </select>
+      </div>
+      <button type="submit" class="mt-gutter-sm inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+        Ajouter l&#39;élève
+      </button>
+    </form>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="toast" hidden role="status" class="fixed top-[72px] left-1/2 -translate-x-1/2 z-40 px-gutter-lg py-gutter-sm rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md">
+    Paiement enregistré
+  </div>
+
+  <script>
+    (function () {
+      const MONTHLY_FEE = 10000;
+      const MONTHS = ['Octobre 2026', 'Novembre 2026', 'Décembre 2026'];
+      let monthIndex = 2;
+      let activeStatus = 'all';
+      let activeClass = 'all';
+      let selectedStudentId = null;
+
+      const students = [
+        { id: 1, name: 'Aminata Diallo', grade: 'Terminale', status: 'arrears', arrearsMonths: 2, owedLabel: 'oct., nov., déc.', paidDate: null },
+        { id: 2, name: 'Ibrahima Traoré', grade: '3ème', status: 'arrears', arrearsMonths: 1, owedLabel: 'nov., déc.', paidDate: null },
+        { id: 3, name: 'Aïssatou Sow', grade: '1ère', status: 'pending', arrearsMonths: 0, owedLabel: 'déc. 2026', paidDate: null },
+        { id: 4, name: 'Ousmane Ndiaye', grade: 'Terminale', status: 'pending', arrearsMonths: 0, owedLabel: 'déc. 2026', paidDate: null },
+        { id: 5, name: 'Moussa Koné', grade: '3ème', status: 'paid', arrearsMonths: 0, owedLabel: '', paidDate: '22/12/2026' },
+        { id: 6, name: 'Fatoumata Bâ', grade: 'Terminale', status: 'paid', arrearsMonths: 0, owedLabel: '', paidDate: '21/12/2026' },
+        { id: 7, name: 'Mariama Camara', grade: '1ère', status: 'paid', arrearsMonths: 0, owedLabel: '', paidDate: '20/12/2026' },
+        { id: 8, name: 'Cheikh Diop', grade: 'Terminale', status: 'paid', arrearsMonths: 0, owedLabel: '', paidDate: '19/12/2026' },
+        { id: 9, name: 'Kadiatou Touré', grade: '1ère', status: 'paid', arrearsMonths: 0, owedLabel: '', paidDate: '18/12/2026' },
+        { id: 10, name: 'Mamadou Barry', grade: '3ème', status: 'paid', arrearsMonths: 0, owedLabel: '', paidDate: '18/12/2026' },
+        { id: 11, name: 'Ndeye Fall', grade: '1ère', status: 'paid', arrearsMonths: 0, owedLabel: '', paidDate: '15/12/2026' },
+        { id: 12, name: 'Sékou Keïta', grade: '3ème', status: 'paid', arrearsMonths: 0, owedLabel: '', paidDate: '12/12/2026' }
+      ];
+
+      function formatFCFA(amount) {
+        return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' FCFA';
+      }
+
+      function renderSummary() {
+        const total = students.length;
+        const paidCount = students.filter(s => s.status === 'paid').length;
+        const arrearsCount = students.filter(s => s.status === 'arrears').length;
+        const pendingCount = students.filter(s => s.status === 'pending').length;
+
+        const collected = paidCount * MONTHLY_FEE;
+        const expected = total * MONTHLY_FEE;
+        const pct = total > 0 ? Math.round((paidCount / total) * 100) : 0;
+
+        document.getElementById('summary-student-count').textContent = total + ' élèves';
+        document.getElementById('summary-collected').textContent = formatFCFA(collected);
+        document.getElementById('summary-percent').textContent = pct + ' %';
+        document.getElementById('summary-expected').textContent = 'Encaissés sur ' + formatFCFA(expected) + ' attendus';
+        document.getElementById('summary-progress-bar').style.width = pct + '%';
+        document.getElementById('summary-paid-count').textContent = paidCount + ' à jour';
+        document.getElementById('summary-arrears-count').textContent = arrearsCount + (arrearsCount > 1 ? ' en arriéré' : ' en arriéré');
+
+        const statusBtns = document.querySelectorAll('.status-filter-btn');
+        statusBtns.forEach(btn => {
+          const type = btn.getAttribute('data-status-filter');
+          const span = btn.querySelector('span:last-child');
+          if (type === 'all') span.textContent = 'Tous (' + total + ')';
+          if (type === 'arrears') span.textContent = 'Arriérés (' + arrearsCount + ')';
+          if (type === 'pending') span.textContent = 'En attente (' + pendingCount + ')';
+          if (type === 'paid') span.textContent = 'À jour (' + paidCount + ')';
+        });
+      }
+
+      function renderStudents() {
+        const listEl = document.getElementById('student-list');
+        const filtered = students.filter(s => {
+          const matchStatus = activeStatus === 'all' || s.status === activeStatus;
+          const matchClass = activeClass === 'all' || s.grade === activeClass;
+          return matchStatus && matchClass;
+        });
+
+        document.getElementById('visible-count-label').textContent = filtered.length + (filtered.length > 1 ? ' affichés' : ' affiché');
+
+        if (filtered.length === 0) {
+          listEl.innerHTML = '<div class="p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant text-center"><p class="font-body text-body-md text-light-on-surface-variant">Aucun élève dans cette catégorie.</p></div>';
+          return;
+        }
+
+        listEl.innerHTML = filtered.map(s => {
+          let badgeHtml = '';
+          let detailHtml = '';
+          let actionHtml = '';
+
+          if (s.status === 'arrears') {
+            const totalOwed = (s.arrearsMonths + 1) * MONTHLY_FEE;
+            badgeHtml = `<span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">error</span><span data-design-text-token="label-sm">${s.arrearsMonths} ${s.arrearsMonths > 1 ? 'arriérés' : 'arriéré'}</span></span>`;
+            detailHtml = `<p data-design-text-token="body-md" class="font-body text-body-md text-light-error tabular-nums">${formatFCFA(totalOwed)} (${s.owedLabel})</p>`;
+            actionHtml = `<button type="button" data-pay-id="${s.id}" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="pay-btn inline-flex items-center justify-center min-h-[40px] px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change"><span data-design-text-token="label-md">Encaisser</span></button>`;
+          } else if (s.status === 'pending') {
+            badgeHtml = `<span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span><span data-design-text-token="label-sm">En attente</span></span>`;
+            detailHtml = `<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">${formatFCFA(MONTHLY_FEE)} · Fin de mois</p>`;
+            actionHtml = `<button type="button" data-pay-id="${s.id}" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="pay-btn inline-flex items-center justify-center min-h-[40px] px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change"><span data-design-text-token="label-md">Encaisser</span></button>`;
+          } else {
+            badgeHtml = `<span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span><span data-design-text-token="label-sm">À jour</span></span>`;
+            detailHtml = `<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">${formatFCFA(MONTHLY_FEE)} · Payé le ${s.paidDate}</p>`;
+            actionHtml = `<span class="inline-flex items-center justify-center w-[40px] h-[40px] rounded-full bg-success-container text-on-success-container" aria-label="Payé"><span class="material-symbols-outlined text-[18px]">done</span></span>`;
+          }
+
+          return `
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="min-w-0 flex flex-col gap-gutter-xs">
+                <header class="flex items-center flex-wrap gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${s.name}</h3>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant">${s.grade}</span>
+                </header>
+                <div class="flex items-center flex-wrap gap-gutter-xs">
+                  ${badgeHtml}
+                </div>
+                ${detailHtml}
+              </div>
+              <footer class="shrink-0">
+                ${actionHtml}
+              </footer>
+            </article>
+          `;
+        }).join('');
+
+        document.querySelectorAll('.pay-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            openPayModal(Number(btn.getAttribute('data-pay-id')));
+          });
+        });
+      }
+
+      function openPayModal(id) {
+        const s = students.find(item => item.id === id);
+        if (!s) return;
+        selectedStudentId = id;
+        const monthsCount = s.status === 'arrears' ? s.arrearsMonths + 1 : 1;
+        document.getElementById('pay-modal-name').textContent = s.name;
+        document.getElementById('pay-modal-class').textContent = s.grade + ' · ' + formatFCFA(MONTHLY_FEE) + ' / mois';
+        document.getElementById('pay-modal-months').textContent = s.owedLabel || 'Décembre 2026';
+        document.getElementById('pay-modal-amount').textContent = formatFCFA(monthsCount * MONTHLY_FEE);
+        document.getElementById('pay-modal').hidden = false;
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.hidden = false;
+        setTimeout(() => { toast.hidden = true; }, 2200);
+      }
+
+      document.getElementById('close-pay-modal').addEventListener('click', () => {
+        document.getElementById('pay-modal').hidden = true;
+      });
+      document.getElementById('cancel-pay-btn').addEventListener('click', () => {
+        document.getElementById('pay-modal').hidden = true;
+      });
+      document.getElementById('confirm-pay-btn').addEventListener('click', () => {
+        const s = students.find(item => item.id === selectedStudentId);
+        if (s) {
+          s.status = 'paid';
+          s.arrearsMonths = 0;
+          s.paidDate = '24/12/2026';
+          renderSummary();
+          renderStudents();
+          showToast('Paiement enregistré pour ' + s.name);
+        }
+        document.getElementById('pay-modal').hidden = true;
+      });
+
+      document.getElementById('open-add-student-btn').addEventListener('click', () => {
+        document.getElementById('add-modal').hidden = false;
+      });
+      document.getElementById('close-add-modal').addEventListener('click', () => {
+        document.getElementById('add-modal').hidden = true;
+      });
+      document.getElementById('add-student-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameInput = document.getElementById('new-student-name');
+        const gradeInput = document.getElementById('new-student-class');
+        const name = nameInput.value.trim();
+        if (!name) return;
+        students.unshift({
+          id: Date.now(),
+          name: name,
+          grade: gradeInput.value,
+          status: 'pending',
+          arrearsMonths: 0,
+          owedLabel: 'déc. 2026',
+          paidDate: null
+        });
+        nameInput.value = '';
+        document.getElementById('add-modal').hidden = true;
+        renderSummary();
+        renderStudents();
+        showToast(name + ' ajouté à la liste');
+      });
+
+      document.querySelectorAll('.status-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeStatus = btn.getAttribute('data-status-filter');
+          document.querySelectorAll('.status-filter-btn').forEach(b => {
+            const isSelected = b === btn;
+            b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            if (b.getAttribute('data-status-filter') !== 'arrears') {
+              b.className = isSelected
+                ? 'status-filter-btn shrink-0 inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change'
+                : 'status-filter-btn shrink-0 inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change';
+            }
+          });
+          renderStudents();
+        });
+      });
+
+      document.querySelectorAll('.class-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeClass = btn.getAttribute('data-class-filter');
+          document.querySelectorAll('.class-filter-btn').forEach(b => {
+            const isSelected = b === btn;
+            b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            b.className = isSelected
+              ? 'class-filter-btn shrink-0 inline-flex items-center justify-center min-h-[34px] px-gutter-md py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-label text-label-md transition-colors duration-state-change ease-state-change'
+              : 'class-filter-btn shrink-0 inline-flex items-center justify-center min-h-[34px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+          });
+          renderStudents();
+        });
+      });
+
+      document.getElementById('prev-month-btn').addEventListener('click', () => {
+        if (monthIndex > 0) {
+          monthIndex--;
+          document.getElementById('current-month-label').textContent = MONTHS[monthIndex];
+        }
+      });
+      document.getElementById('next-month-btn').addEventListener('click', () => {
+        if (monthIndex < MONTHS.length - 1) {
+          monthIndex++;
+          document.getElementById('current-month-label').textContent = MONTHS[monthIndex];
+        }
+      });
+
+      document.getElementById('nav-history-link').addEventListener('click', (e) => {
+        e.preventDefault();
+        showToast('L\'écran Historique est prêt à être ajouté');
+      });
+
+      renderSummary();
+      renderStudents();
+    })();
+  </script>
+
+
+</body></html>

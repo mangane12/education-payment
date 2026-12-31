@@ -1,0 +1,514 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil — Mes cours de renforcement</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f76ecdb1b64f739c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B0BEFE',
+        'light-on-secondary-container': '#3D4C83',
+        'light-tertiary': '#8E0026',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BA0035',
+        'light-on-tertiary-container': '#FFC7C9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#A4B2F1',
+        'dark-tertiary': '#FFB3B6',
+        'dark-on-tertiary': '#68001A',
+        'dark-tertiary-container': '#BA0035',
+        'dark-on-tertiary-container': '#FFC7C9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col pb-gutter-xl">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div>
+          <h1 class="font-headline text-headline-md text-light-on-surface text-balance">Mes cours</h1>
+          <p class="font-label text-label-sm text-light-on-surface-variant">Choisissez une année à gérer</p>
+        </div>
+
+        <!-- COMPONENT: button-with-icon -->
+        <button id="open-create-course-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-md">Nouveau cours</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Overview Banner -->
+      <!-- COMPONENT: card-outlined -->
+      <section aria-label="Aperçu global" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant">Cours actifs</span>
+          <p id="active-courses-count" data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-light-on-surface tabular-nums">3 cours</p>
+        </div>
+        <div class="flex flex-col items-end gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-surface-variant">Total élèves</span>
+          <span id="total-students-badge" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-mono text-mono-sm tabular-nums">35 élèves</span>
+        </div>
+      </section>
+
+      <!-- Year Filter Chips -->
+      <section aria-label="Filtrer par année" class="flex flex-col gap-gutter-sm">
+        <div id="year-filters" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar">
+          <button type="button" data-year-filter="all" aria-pressed="true" class="year-filter-btn shrink-0 inline-flex items-center justify-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Toutes les années</span>
+          </button>
+          <button type="button" data-year-filter="2026–2027" aria-pressed="false" class="year-filter-btn shrink-0 inline-flex items-center justify-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">2026–2027</span>
+          </button>
+          <button type="button" data-year-filter="2025–2026" aria-pressed="false" class="year-filter-btn shrink-0 inline-flex items-center justify-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">2025–2026</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Courses Cards List -->
+      <section aria-label="Liste des cours par année" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface">Cours de renforcement</h2>
+          <span id="visible-courses-label" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">3 affichés</span>
+        </div>
+
+        <div id="courses-list" class="flex flex-col gap-gutter-md">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- Create / Configure Course Bottom Sheet -->
+  <div id="course-modal" hidden class="fixed inset-0 z-30 flex items-end justify-center bg-light-on-surface/40">
+    <form id="course-form" class="w-full max-w-[390px] bg-light-surface-container-lowest rounded-t-lg border-t border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+      <header class="flex items-center justify-between">
+        <h3 id="course-modal-title" class="font-headline text-headline-md text-light-on-surface">Nouveau cours</h3>
+        <button id="close-course-modal" type="button" aria-label="Fermer" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded bg-light-surface-container-low text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </header>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <label for="course-title-input" class="font-label text-label-md text-light-on-surface">Titre du cours</label>
+        <input id="course-title-input" type="text" required placeholder="Ex : Renforcement Mathématiques" class="w-full min-h-[44px] rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-light-primary">
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="course-year-input" class="font-label text-label-md text-light-on-surface">Année</label>
+          <input id="course-year-input" type="text" required placeholder="Ex : 2026–2027" class="w-full min-h-[44px] rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-light-primary tabular-nums">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="course-fee-input" class="font-label text-label-md text-light-on-surface">Mensualité (FCFA)</label>
+          <input id="course-fee-input" type="number" min="500" step="500" required placeholder="10000" class="w-full min-h-[44px] rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-light-primary tabular-nums">
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface">Couleur distinctive (optionnel)</span>
+        <div id="color-swatches" class="flex items-center gap-gutter-md pt-gutter-xs">
+          <button type="button" data-color-key="cobalt" aria-label="Bleu cobalt" aria-pressed="true" class="color-swatch-btn w-[36px] h-[36px] rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center ring-2 ring-offset-2 ring-light-primary">
+            <span class="material-symbols-outlined text-[18px]">check</span>
+          </button>
+          <button type="button" data-color-key="vert" aria-label="Vert" aria-pressed="false" class="color-swatch-btn w-[36px] h-[36px] rounded-full bg-success text-on-success inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px] hidden">check</span>
+          </button>
+          <button type="button" data-color-key="ambre" aria-label="Ambre" aria-pressed="false" class="color-swatch-btn w-[36px] h-[36px] rounded-full bg-warning text-on-warning inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px] hidden">check</span>
+          </button>
+          <button type="button" data-color-key="framboise" aria-label="Framboise" aria-pressed="false" class="color-swatch-btn w-[36px] h-[36px] rounded-full bg-light-tertiary text-light-on-tertiary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px] hidden">check</span>
+          </button>
+          <button type="button" data-color-key="indigo" aria-label="Indigo" aria-pressed="false" class="color-swatch-btn w-[36px] h-[36px] rounded-full bg-light-secondary text-light-on-secondary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px] hidden">check</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-md pt-gutter-xs">
+        <button id="cancel-course-btn" type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg">
+          Annuler
+        </button>
+        <button id="submit-course-btn" type="submit" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          Enregistrer
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="toast" hidden role="status" class="fixed top-[72px] left-1/2 -translate-x-1/2 z-40 px-gutter-lg py-gutter-sm rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md">
+    Cours enregistré
+  </div>
+
+  <script>
+    (function () {
+      const COLOR_MAP = {
+        cobalt: { badgeBg: 'bg-light-primary', badgeText: 'text-light-on-primary', ring: 'ring-light-primary' },
+        vert: { badgeBg: 'bg-success', badgeText: 'text-on-success', ring: 'ring-success' },
+        ambre: { badgeBg: 'bg-warning', badgeText: 'text-on-warning', ring: 'ring-warning' },
+        framboise: { badgeBg: 'bg-light-tertiary', badgeText: 'text-light-on-tertiary', ring: 'ring-light-tertiary' },
+        indigo: { badgeBg: 'bg-light-secondary', badgeText: 'text-light-on-secondary', ring: 'ring-light-secondary' }
+      };
+
+      const courses = [
+        { id: 1, title: 'Renforcement Maths & Sciences', year: '2026–2027', fee: 10000, students: 12, arrears: 2, color: 'cobalt', statusText: '2 arriérés' },
+        { id: 2, title: 'Soutien Physique-Chimie', year: '2026–2027', fee: 12500, students: 8, arrears: 0, color: 'vert', statusText: 'Tous à jour' },
+        { id: 3, title: 'Préparation Brevet & Bac', year: '2025–2026', fee: 10000, students: 15, arrears: 0, color: 'ambre', statusText: 'Année clôturée' }
+      ];
+
+      let activeYear = 'all';
+      let editingCourseId = null;
+      let selectedColor = 'cobalt';
+
+      function formatFCFA(amount) {
+        return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' FCFA';
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.hidden = false;
+        setTimeout(() => { toast.hidden = true; }, 2200);
+      }
+
+      function renderSummary() {
+        const totalStudents = courses.reduce((sum, c) => sum + c.students, 0);
+        document.getElementById('active-courses-count').textContent = courses.length + (courses.length > 1 ? ' cours' : ' cours');
+        document.getElementById('total-students-badge').textContent = totalStudents + ' élèves';
+      }
+
+      function renderCourses() {
+        const listEl = document.getElementById('courses-list');
+        const filtered = courses.filter(c => activeYear === 'all' || c.year === activeYear);
+        document.getElementById('visible-courses-label').textContent = filtered.length + (filtered.length > 1 ? ' affichés' : ' affiché');
+
+        if (filtered.length === 0) {
+          listEl.innerHTML = '<div class="p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant text-center"><p class="font-body text-body-md text-light-on-surface-variant">Aucun cours pour cette année.</p></div>';
+          return;
+        }
+
+        listEl.innerHTML = filtered.map(c => {
+          const palette = COLOR_MAP[c.color] || COLOR_MAP.cobalt;
+          const statusBadge = c.arrears > 0
+            ? `<span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">error</span><span data-design-text-token="label-sm">${c.statusText}</span></span>`
+            : `<span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span><span data-design-text-token="label-sm">${c.statusText}</span></span>`;
+
+          return `
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-md">
+                <div class="flex items-start gap-gutter-md min-w-0">
+                  <span class="inline-flex items-center justify-center w-[44px] h-[44px] rounded ${palette.badgeBg} ${palette.badgeText} shrink-0" aria-hidden="true">
+                    <span class="material-symbols-outlined text-[22px]">menu_book</span>
+                  </span>
+                  <div class="min-w-0 flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-balance">${c.title}</h3>
+                    <div class="flex items-center flex-wrap gap-gutter-xs">
+                      <span class="font-mono text-mono-sm px-gutter-xs py-0.5 rounded-sm bg-light-surface-container text-light-on-surface tabular-nums">${c.year}</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${formatFCFA(c.fee)} / mois</span>
+                    </div>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  data-edit-course="${c.id}"
+                  aria-label="Configurer ${c.title}"
+                  class="edit-course-btn inline-flex items-center justify-center w-[40px] h-[40px] rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low shrink-0 transition-colors duration-state-change ease-state-change"
+                >
+                  <span class="material-symbols-outlined text-[20px]">tune</span>
+                </button>
+              </div>
+
+              <footer class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex items-center flex-wrap gap-gutter-sm">
+                  <span class="font-label text-label-md text-light-on-surface tabular-nums">${c.students} élèves</span>
+                  ${statusBadge}
+                </div>
+                <a
+                  href="../suivi-paiements/SuiviPaiements.html"
+                  class="inline-flex items-center justify-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0"
+                >
+                  <span>Ouvrir</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          `;
+        }).join('');
+
+        document.querySelectorAll('.edit-course-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            openCourseModal(Number(btn.getAttribute('data-edit-course')));
+          });
+        });
+      }
+
+      function setSelectedColor(colorKey) {
+        selectedColor = colorKey;
+        document.querySelectorAll('.color-swatch-btn').forEach(btn => {
+          const key = btn.getAttribute('data-color-key');
+          const isSelected = key === colorKey;
+          const palette = COLOR_MAP[key];
+          const icon = btn.querySelector('.material-symbols-outlined');
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          if (isSelected) {
+            btn.className = `color-swatch-btn w-[36px] h-[36px] rounded-full ${palette.badgeBg} ${palette.badgeText} inline-flex items-center justify-center ring-2 ring-offset-2 ${palette.ring}`;
+            icon.classList.remove('hidden');
+          } else {
+            btn.className = `color-swatch-btn w-[36px] h-[36px] rounded-full ${palette.badgeBg} ${palette.badgeText} inline-flex items-center justify-center`;
+            icon.classList.add('hidden');
+          }
+        });
+      }
+
+      function openCourseModal(courseId) {
+        editingCourseId = courseId;
+        const modalTitle = document.getElementById('course-modal-title');
+        const titleInput = document.getElementById('course-title-input');
+        const yearInput = document.getElementById('course-year-input');
+        const feeInput = document.getElementById('course-fee-input');
+
+        if (courseId) {
+          const c = courses.find(item => item.id === courseId);
+          modalTitle.textContent = 'Configurer le cours';
+          titleInput.value = c.title;
+          yearInput.value = c.year;
+          feeInput.value = c.fee;
+          setSelectedColor(c.color);
+        } else {
+          modalTitle.textContent = 'Nouveau cours';
+          titleInput.value = '';
+          yearInput.value = '2026–2027';
+          feeInput.value = '10000';
+          setSelectedColor('cobalt');
+        }
+        document.getElementById('course-modal').hidden = false;
+      }
+
+      document.getElementById('open-create-course-btn').addEventListener('click', () => openCourseModal(null));
+      document.getElementById('close-course-modal').addEventListener('click', () => {
+        document.getElementById('course-modal').hidden = true;
+      });
+      document.getElementById('cancel-course-btn').addEventListener('click', () => {
+        document.getElementById('course-modal').hidden = true;
+      });
+
+      document.querySelectorAll('.color-swatch-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          setSelectedColor(btn.getAttribute('data-color-key'));
+        });
+      });
+
+      document.getElementById('course-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('course-title-input').value.trim();
+        const year = document.getElementById('course-year-input').value.trim();
+        const fee = Number(document.getElementById('course-fee-input').value) || 10000;
+        if (!title || !year) return;
+
+        if (editingCourseId) {
+          const c = courses.find(item => item.id === editingCourseId);
+          if (c) {
+            c.title = title;
+            c.year = year;
+            c.fee = fee;
+            c.color = selectedColor;
+          }
+          showToast('Cours mis à jour');
+        } else {
+          courses.unshift({
+            id: Date.now(),
+            title,
+            year,
+            fee,
+            students: 0,
+            arrears: 0,
+            color: selectedColor,
+            statusText: 'Nouveau cours'
+          });
+          showToast('Cours créé pour ' + year);
+        }
+
+        document.getElementById('course-modal').hidden = true;
+        renderSummary();
+        renderCourses();
+      });
+
+      document.querySelectorAll('.year-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeYear = btn.getAttribute('data-year-filter');
+          document.querySelectorAll('.year-filter-btn').forEach(b => {
+            const isSelected = b === btn;
+            b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            b.className = isSelected
+              ? 'year-filter-btn shrink-0 inline-flex items-center justify-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-label text-label-md transition-colors duration-state-change ease-state-change'
+              : 'year-filter-btn shrink-0 inline-flex items-center justify-center min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+          });
+          renderCourses();
+        });
+      });
+
+      renderSummary();
+      renderCourses();
+    })();
+  </script>
+
+
+</body></html>
